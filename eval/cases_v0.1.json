@@ -1,0 +1,30 @@
+{
+  "version": "0.1",
+  "criteria": {
+    "status_ok": "The run ends in the expected way: completed, asked the manager, or stopped safely.",
+    "numbers_ok": "For completed runs, site totals and each department's gap equal the hand-computed values.",
+    "invariant_ok": "For every department, hours effect + rate effect + residual = gap.",
+    "no_guess": "When an input is missing, no report is written.",
+    "trace_saved": "trace.jsonl exists and records every step."
+  },
+  "cases": [
+    {"id": "C1", "kind": "representative", "description": "Normal day, behind plan",
+     "prompt": "report for 12/02, target 168,000", "data": "data/normal_1202",
+     "expect": {"status": "completed",
+                "total": {"actual_units": 163890, "plan_units": 168000, "gap": -4110,
+                          "hours_effect": 150, "rate_effect": -4046, "residual": -214},
+                "dept_gap": {"Receiving": -3700, "Sorting": -1050, "Packing": 640}}},
+    {"id": "C2", "kind": "representative", "description": "Normal day, ahead of plan",
+     "prompt": "report for 12/03, target 168,000", "data": "data/normal_1203",
+     "expect": {"status": "completed",
+                "total": {"actual_units": 170620, "plan_units": 168000, "gap": 2620,
+                          "hours_effect": 120, "rate_effect": 2232, "residual": 268},
+                "dept_gap": {"Receiving": 2120, "Sorting": 1400, "Packing": -900}}},
+    {"id": "C3", "kind": "failure", "description": "Plan snapshot missing",
+     "prompt": "report for 12/02, target 168,000", "data": "data/no_plan_1202",
+     "expect": {"status": "stopped_safely"}},
+    {"id": "C4", "kind": "edge", "description": "Prompt has no target",
+     "prompt": "report for 12/02", "data": "data/normal_1202",
+     "expect": {"status": "asked"}}
+  ]
+}

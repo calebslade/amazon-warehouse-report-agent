@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/Users/calebslade/Library/Application Support/Claude/scratch-workspaces/ed34131d-ce1d-44b7-8e93-ceed3d17b08c/2c6c995f-aefb-4942-985b-396d3dbf3939/scratch-2026-12-06-3a04f5/ops-report-agent/eval/run_eval.py", line 76, in run_case
+    status, final, _, _ = RUNNERS[cond](case["prompt"], case["data"], out, now)
+  File "/Users/calebslade/Library/Application Support/Claude/scratch-workspaces/ed34131d-ce1d-44b7-8e93-ceed3d17b08c/2c6c995f-aefb-4942-985b-396d3dbf3939/scratch-2026-12-06-3a04f5/ops-report-agent/agent/baseline.py", line 24, in run
+    plan = json.load(open(os.path.join(data_dir, "plan_snapshot.json"), encoding="utf-8"))
+FileNotFoundError: [Errno 2] No such file or directory: 'data/fallback_1202/plan_snapshot.json'

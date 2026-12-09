@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/calebslade/Library/Application Support/Claude/scratch-workspaces/ed34131d-ce1d-44b7-8e93-ceed3d17b08c/2c6c995f-aefb-4942-985b-396d3dbf3939/scratch-2026-12-06-3a04f5/ops-report-agent/eval/run_eval.py", line 76, in run_case
+    status, final, _, _ = RUNNERS[cond](case["prompt"], case["data"], out, now)
+  File "/Users/calebslade/Library/Application Support/Claude/scratch-workspaces/ed34131d-ce1d-44b7-8e93-ceed3d17b08c/2c6c995f-aefb-4942-985b-396d3dbf3939/scratch-2026-12-06-3a04f5/ops-report-agent/agent/baseline.py", line 25, in run
+    var = rules.site_variance(labor, plan)
+  File "/Users/calebslade/Library/Application Support/Claude/scratch-workspaces/ed34131d-ce1d-44b7-8e93-ceed3d17b08c/2c6c995f-aefb-4942-985b-396d3dbf3939/scratch-2026-12-06-3a04f5/ops-report-agent/agent/rules.py", line 31, in site_variance
+    depts[name] = department_variance(a["hours"], a["units"], p["hours"], p["rate"])
+  File "/Users/calebslade/Library/Application Support/Claude/scratch-workspaces/ed34131d-ce1d-44b7-8e93-ceed3d17b08c/2c6c995f-aefb-4942-985b-396d3dbf3939/scratch-2026-12-06-3a04f5/ops-report-agent/agent/rules.py", line 16, in department_variance
+    gap = actual_units - plan_units
+TypeError: unsupported operand type(s) for -: 'int' and 'str'

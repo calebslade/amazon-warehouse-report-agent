@@ -1,0 +1,9 @@
+{"step": 0, "kind": "prompt", "content": "report for 12/02, target 168,000"}
+{"step": 1, "kind": "thought", "content": "Report for 2026-12-02, target 168,000. First, check that the day's data has had time to settle."}
+{"step": 1, "kind": "action", "content": {"tool": "check_timing", "args": {"date": "2026-12-02"}}}
+{"step": 1, "kind": "observation", "content": {"ok": true, "early": false, "now": "2026-12-03T06:30", "settles_at": "2026-12-03T02:00"}}
+{"step": 2, "kind": "thought", "content": "It is 2026-12-03T06:30, after the data settled at 2026-12-03T02:00. Next: labor hours and units."}
+{"step": 2, "kind": "action", "content": {"tool": "pull_labor", "args": {"date": "2026-12-02"}}}
+{"step": 2, "kind": "observation", "content": "ERROR [malformed]: labor data: Packing has 50 units but 0.4 hours, which rounds to 0", "is_error": true}
+{"step": 3, "kind": "thought", "content": "pull_labor failed (malformed) and no rule lets me recover: labor data: Packing has 50 units but 0.4 hours, which rounds to 0. I'll stop without writing a report, so no number is guessed."}
+{"step": 3, "kind": "final", "content": "Could not build the report: labor data: Packing has 50 units but 0.4 hours, which rounds to 0. Nothing was saved."}

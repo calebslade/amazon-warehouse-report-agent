@@ -1,0 +1,48 @@
+{
+  "departments": {
+    "Receiving": {
+      "actual_hours": 380,
+      "actual_rate": 116.6,
+      "actual_units": 44300,
+      "plan_hours": 400,
+      "plan_rate": 120,
+      "plan_units": 48000,
+      "gap": -3700,
+      "hours_effect": -2400,
+      "rate_effect": -1292,
+      "residual": -8
+    },
+    "Sorting": {
+      "actual_hours": 623,
+      "actual_rate": 142.8,
+      "actual_units": 88950,
+      "plan_hours": 600,
+      "plan_rate": 150,
+      "plan_units": 90000,
+      "gap": -1050,
+      "hours_effect": 3450,
+      "rate_effect": -4486,
+      "residual": -14
+    },
+    "Packing": {
+      "actual_hours": 291,
+      "actual_rate": 105.3,
+      "actual_units": 30640,
+      "plan_hours": 300,
+      "plan_rate": 100,
+      "plan_units": 30000,
+      "gap": 640,
+      "hours_effect": -900,
+      "rate_effect": 1542,
+      "residual": -2
+    }
+  },
+  "total": {
+    "actual_units": 163890,
+    "plan_units": 168000,
+    "gap": -4110,
+    "hours_effect": 150,
+    "rate_effect": -4236,
+    "residual": -24
+  }
+}

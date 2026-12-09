@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/Users/calebslade/Library/Application Support/Claude/scratch-workspaces/ed34131d-ce1d-44b7-8e93-ceed3d17b08c/2c6c995f-aefb-4942-985b-396d3dbf3939/scratch-2026-12-06-3a04f5/ops-report-agent/eval/run_eval.py", line 48, in main
+    status, final, _, _ = run(case["prompt"], case["data"], out)
+  File "/Users/calebslade/Library/Application Support/Claude/scratch-workspaces/ed34131d-ce1d-44b7-8e93-ceed3d17b08c/2c6c995f-aefb-4942-985b-396d3dbf3939/scratch-2026-12-06-3a04f5/ops-report-agent/agent/react.py", line 79, in run
+    obs = getattr(tb, action)(**payload)
+  File "/Users/calebslade/Library/Application Support/Claude/scratch-workspaces/ed34131d-ce1d-44b7-8e93-ceed3d17b08c/2c6c995f-aefb-4942-985b-396d3dbf3939/scratch-2026-12-06-3a04f5/ops-report-agent/agent/tools.py", line 28, in pull_plan
+    rec = sources.plan_snapshot(self.data_dir, date)
+  File "/Users/calebslade/Library/Application Support/Claude/scratch-workspaces/ed34131d-ce1d-44b7-8e93-ceed3d17b08c/2c6c995f-aefb-4942-985b-396d3dbf3939/scratch-2026-12-06-3a04f5/ops-report-agent/agent/sources.py", line 26, in plan_snapshot
+    rec = _load(data_dir, "plan_snapshot.json")
+  File "/Users/calebslade/Library/Application Support/Claude/scratch-workspaces/ed34131d-ce1d-44b7-8e93-ceed3d17b08c/2c6c995f-aefb-4942-985b-396d3dbf3939/scratch-2026-12-06-3a04f5/ops-report-agent/agent/sources.py", line 13, in _load
+    raise SourceError("{} not found in {}".format(name, data_dir))
+agent.sources.SourceError: plan_snapshot.json not found in data/no_plan_1202

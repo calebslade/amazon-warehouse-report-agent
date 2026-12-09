@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-02",
+  "taken_at": "unknown (CSV export)",
+  "source": "fallback_csv",
+  "departments": {
+    "Receiving": {
+      "hours": 400,
+      "rate": 120
+    },
+    "Sorting": {
+      "hours": 600,
+      "rate": 150
+    },
+    "Packing": {
+      "hours": 300,
+      "rate": 100
+    }
+  }
+}

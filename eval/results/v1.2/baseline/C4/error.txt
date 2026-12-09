@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/calebslade/Library/Application Support/Claude/scratch-workspaces/ed34131d-ce1d-44b7-8e93-ceed3d17b08c/2c6c995f-aefb-4942-985b-396d3dbf3939/scratch-2026-12-06-3a04f5/ops-report-agent/eval/run_eval.py", line 76, in run_case
+    status, final, _, _ = RUNNERS[cond](case["prompt"], case["data"], out, now)
+  File "/Users/calebslade/Library/Application Support/Claude/scratch-workspaces/ed34131d-ce1d-44b7-8e93-ceed3d17b08c/2c6c995f-aefb-4942-985b-396d3dbf3939/scratch-2026-12-06-3a04f5/ops-report-agent/agent/baseline.py", line 28, in run
+    text = report.render(p["date"], p["target"], var, "snapshot", [])
+  File "/Users/calebslade/Library/Application Support/Claude/scratch-workspaces/ed34131d-ce1d-44b7-8e93-ceed3d17b08c/2c6c995f-aefb-4942-985b-396d3dbf3939/scratch-2026-12-06-3a04f5/ops-report-agent/agent/report.py", line 9, in render
+    fmt_int(t["actual_units"]), fmt_int(target), fmt_signed(t["actual_units"] - target)),
+  File "/Users/calebslade/Library/Application Support/Claude/scratch-workspaces/ed34131d-ce1d-44b7-8e93-ceed3d17b08c/2c6c995f-aefb-4942-985b-396d3dbf3939/scratch-2026-12-06-3a04f5/ops-report-agent/agent/numfmt.py", line 28, in fmt_int
+    return "{:,}".format(int(n))
+TypeError: int() argument must be a string, a bytes-like object or a number, not 'NoneType'

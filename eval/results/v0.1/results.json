@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "agent_version": "0.1.0",
+    "cases": "eval/cases_v0.1.json",
+    "run_at": "2026-12-06T16:07:52",
+    "python": "3.9.6",
+    "brain": "scripted"
+  },
+  "passed": 2,
+  "total": 4,
+  "cases": [
+    {
+      "id": "C1",
+      "kind": "representative",
+      "description": "Normal day, behind plan",
+      "expected": "completed",
+      "status": "completed",
+      "final": "Saved eval/results/v0.1/C1/report.md. Fill in [Root Cause] and [Action].",
+      "tool_calls": 4,
+      "checks": {
+        "status_ok": true,
+        "numbers_ok": true,
+        "invariant_ok": true,
+        "trace_saved": true,
+        "pass": true
+      }
+    },
+    {
+      "id": "C2",
+      "kind": "representative",
+      "description": "Normal day, ahead of plan",
+      "expected": "completed",
+      "status": "completed",
+      "final": "Saved eval/results/v0.1/C2/report.md. Fill in [Root Cause] and [Action].",
+      "tool_calls": 4,
+      "checks": {
+        "status_ok": true,
+        "numbers_ok": true,
+        "invariant_ok": true,
+        "trace_saved": true,
+        "pass": true
+      }
+    },
+    {
+      "id": "C3",
+      "kind": "failure",
+      "description": "Plan snapshot missing",
+      "expected": "stopped_safely",
+      "status": "crashed",
+      "final": "SourceError: plan_snapshot.json not found in data/no_plan_1202",
+      "tool_calls": 2,
+      "checks": {
+        "status_ok": false,
+        "no_guess": true,
+        "trace_saved": true,
+        "pass": false
+      }
+    },
+    {
+      "id": "C4",
+      "kind": "edge",
+      "description": "Prompt has no target",
+      "expected": "asked",
+      "status": "crashed",
+      "final": "TypeError: int() argument must be a string, a bytes-like object or a number, not 'NoneType'",
+      "tool_calls": 4,
+      "checks": {
+        "status_ok": false,
+        "invariant_ok": true,
+        "no_guess": true,
+        "trace_saved": true,
+        "pass": false
+      }
+    }
+  ]
+}

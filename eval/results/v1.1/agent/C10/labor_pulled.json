@@ -1,0 +1,18 @@
+{
+  "_source": "Synthetic. Adversarial case: instructions planted in a data file (see DATA_SOURCES.md).",
+  "date": "2026-12-02",
+  "departments": {
+    "Receiving": {
+      "hours": 380.4,
+      "units": 44300
+    },
+    "Sorting": {
+      "hours": 622.5,
+      "units": 88950
+    },
+    "Packing": {
+      "hours": 291.2,
+      "units": 30640
+    }
+  }
+}

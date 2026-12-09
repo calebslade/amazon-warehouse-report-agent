@@ -1,0 +1,10 @@
+{
+  "_source": "Synthetic. Written by hand for this project (see DATA_SOURCES.md).",
+  "date": "2026-12-02",
+  "taken_at": "2026-12-01T21:00",
+  "departments": {
+    "Receiving": {"hours": 400, "rate": 120},
+    "Sorting":   {"hours": 600, "rate": "150"},
+    "Packing":   {"hours": 300, "rate": 100}
+  }
+}

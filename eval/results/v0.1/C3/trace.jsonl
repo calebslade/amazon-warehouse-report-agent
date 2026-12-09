@@ -1,0 +1,6 @@
+{"step": 0, "kind": "prompt", "content": "report for 12/02, target 168,000"}
+{"step": 1, "kind": "thought", "content": "Report for 2026-12-02, target 168000. Start with labor: hours and units by department."}
+{"step": 1, "kind": "action", "content": {"tool": "pull_labor", "args": {"date": "2026-12-02"}}}
+{"step": 1, "kind": "observation", "content": {"departments": {"Receiving": {"hours": 380.4, "units": 44300}, "Sorting": {"hours": 622.5, "units": 88950}, "Packing": {"hours": 291.2, "units": 30640}}}}
+{"step": 2, "kind": "thought", "content": "Labor has 3 departments and 1294.1 hours in total. Next, the plan snapshot."}
+{"step": 2, "kind": "action", "content": {"tool": "pull_plan", "args": {"date": "2026-12-02"}}}
